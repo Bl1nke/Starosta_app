@@ -1,0 +1,367 @@
+/* =========================
+   ОСНОВНЫЕ НАСТРОЙКИ
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "SF Pro Display", "Segoe UI", sans-serif;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(83, 100, 255, 0.15),
+            transparent 55%
+        ),
+        #090a0f;
+
+    color: #ffffff;
+
+    min-height: 100vh;
+
+    padding: 24px 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+/* =========================
+   КОНТЕЙНЕР
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 480px;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: calc(100vh - 48px);
+}
+
+
+/* =========================
+   ВЕРХНЯЯ НАДПИСЬ
+========================= */
+
+.top-label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    color: #777d91;
+
+    margin-bottom: 45px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    background: #75e6a5;
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px rgba(117, 230, 165, 0.6);
+}
+
+
+/* =========================
+   ПРИВЕТСТВЕННАЯ КАРТОЧКА
+========================= */
+
+.welcome-card {
+    position: relative;
+
+    padding: 28px 24px;
+
+    border-radius: 28px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.09),
+        rgba(255, 255, 255, 0.025)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    overflow: hidden;
+}
+
+.welcome-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -70px;
+    top: -80px;
+
+    background: rgba(91, 108, 255, 0.2);
+
+    filter: blur(65px);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.welcome-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 17px;
+
+    background: linear-gradient(
+        135deg,
+        #727dff,
+        #9c70ff
+    );
+
+    box-shadow: 0 8px 30px rgba(114, 125, 255, 0.25);
+
+    margin-bottom: 35px;
+}
+
+.welcome-icon span {
+    font-size: 27px;
+    color: white;
+}
+
+.subtitle {
+    color: #9298ad;
+
+    font-size: 14px;
+
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: clamp(36px, 10vw, 46px);
+
+    font-weight: 700;
+
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+
+    margin-bottom: 18px;
+}
+
+.description {
+    max-width: 290px;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    color: #9298ad;
+}
+
+
+/* =========================
+   ВЫБОР РОЛИ
+========================= */
+
+.role-section {
+    margin-top: 42px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.7px;
+
+    color: #777d91;
+
+    margin-bottom: 17px;
+}
+
+.step {
+    color: #555b6d;
+}
+
+
+/* =========================
+   КНОПКИ
+========================= */
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.role-btn {
+    width: 100%;
+
+    min-height: 86px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 16px;
+
+    border-radius: 21px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    background: rgba(255, 255, 255, 0.045);
+
+    color: white;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.role-btn:hover {
+    background: rgba(255, 255, 255, 0.09);
+
+    border-color: rgba(255, 255, 255, 0.18);
+
+    transform: translateY(-2px);
+}
+
+.role-btn:active {
+    transform: scale(0.98);
+}
+
+
+/* ИКОНКИ */
+
+.role-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: rgba(117, 128, 255, 0.13);
+
+    color: #a1a9ff;
+
+    font-size: 23px;
+
+    margin-right: 15px;
+}
+
+
+/* ТЕКСТ */
+
+.role-info {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    flex: 1;
+}
+
+.role-title {
+    font-size: 16px;
+    font-weight: 650;
+}
+
+.role-description {
+    font-size: 12px;
+
+    color: #858b9e;
+}
+
+
+/* СТРЕЛКА */
+
+.arrow {
+    font-size: 20px;
+
+    color: #777d91;
+
+    margin-right: 5px;
+
+    transition: transform 0.25s ease;
+}
+
+.role-btn:hover .arrow {
+    transform: translate(3px, -3px);
+    color: white;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: auto;
+
+    padding-top: 45px;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 9px;
+    font-weight: 600;
+
+    letter-spacing: 1.3px;
+
+    color: #515668;
+}
+
+
+/* =========================
+   АДАПТИВНОСТЬ
+========================= */
+
+@media (max-height: 650px) {
+
+    .top-label {
+        margin-bottom: 25px;
+    }
+
+    .welcome-card {
+        padding: 20px;
+    }
+
+    .welcome-icon {
+        margin-bottom: 20px;
+    }
+
+    .role-section {
+        margin-top: 25px;
+    }
+
+    footer {
+        padding-top: 25px;
+    }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090a0f">
+
+    <title>St — Личный кабинет</title>
+
+    <!-- Telegram WebApp -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="welcome-card">
+
+            <div class="welcome-icon">
+                <span>✦</span>
+            </div>
+
+            <div class="welcome-content">
+                <p class="subtitle">Добро пожаловать</p>
+
+                <h1 id="greeting">
+                    Начнём<br>
+                    знакомство.
+                </h1>
+
+                <p class="description">
+                    Выберите свою роль, чтобы продолжить работу с приложением.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="role-section">
+            <div class="buttons">
+
+                <button class="role-btn" id="starosta-btn">
+
+                    <div class="role-icon">
+                        ♛
+                    </div>
+
+                    <div class="role-info">
+                        <span class="role-title">Староста</span>
+                        <span class="role-description">
+                            Управление группой и информацией
+                        </span>
+                    </div>
+
+                    <span class="arrow">↗</span>
+
+                </button>
+
+                <button class="role-btn" id="stud-btn">
+
+                    <div class="role-icon">
+                        ◈
+                    </div>
+
+                    <div class="role-info">
+                        <span class="role-title">Студент</span>
+                        <span class="role-description">
+                            Использование функций
+                        </span>
+                    </div>
+
+                    <span class="arrow">↗</span>
+
+                </button>
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
