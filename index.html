@@ -16,7 +16,7 @@
 
 <body>
 
-    <main class="container">
+    <main class="container screen" id="screen-role">
 
         <section class="welcome-card">
 
@@ -80,6 +80,44 @@
 
         </section>
     </main>
+    <!-- Экран входа / регистрации -->
+    <section class="container screen" id="screen-auth" hidden>
+        <div class="welcome-card">
+            <div class="welcome-icon">
+                <span id="auth-icon">♛</span>
+            </div>
+
+            <div class="welcome-content">
+                <p class="subtitle" id="auth-subtitle">Вход для старосты</p>
+                <h1 id="auth-title">Авторизация</h1>
+                <p class="description" id="auth-description">
+                    Введите данные вашей группы, чтобы открыть панель управления.
+                </p>
+            </div>
+        </div>
+
+        <form class="auth-form" id="auth-form">
+            <div class="input-group">
+                <label for="group-input">Номер группы</label>
+                <input type="text" id="group-input" placeholder="Например: ИС-21" required>
+            </div>
+
+            <!-- Поле только для старосты (код доступа / пароль) -->
+            <div class="input-group" id="code-group">
+                <label for="code-input">Код доступа</label>
+                <input type="password" id="code-input" placeholder="Введите секретный код">
+            </div>
+
+            <button type="submit" class="role-btn submit-btn" id="auth-submit">
+                <div class="role-info">
+                    <span class="role-title">Продолжить</span>
+                    <span class="role-description" id="submit-hint">Перейти в личный кабинет</span>
+                </div>
+                <span class="arrow">→</span>
+            </button>
+        </form>
+    </section>
+
 
     <script src="app.js"></script>
 
